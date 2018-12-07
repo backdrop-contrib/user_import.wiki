@@ -14,5 +14,6 @@ Under **User accounts > Import > Configure** (admin/people/user_import/configure
    automatically be used to create new user accounts. Directories are scanned during cron runs.
 
    Scanned directories will be in:
+
    `[path to private files]/user_import/uploads/[name of directory]`
 
