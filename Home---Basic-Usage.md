@@ -1,5 +1,3 @@
-# Basic Usage
-
 1. To set permissions of who can import users into the site, navigate to **Configuration > User accounts > Permissions** (admin/people/permissions) and set the "Import users" permission (in the "User Import" section) for the appropriate roles.
 
 2. To import users, navigate to **User accounts > Import > New Import** (admin/people/user_import/add).
