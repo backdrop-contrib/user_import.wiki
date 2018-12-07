@@ -34,3 +34,20 @@
 13. Click "Test" to do an import without committing changes to the database.  Fix any errors that are generated.
 
 14. Click "Import" to complete the import.
+
+
+## Supported CSV File Formats
+
+The following settings are necessary when saving a CSV file which will be used for the import.
+
+- File needs to be saved as "Character Set: Unicode (UTF-8)".
+- Field delimiter: `,` (can be configured as something else, a comma is the default though).
+- Text delimiter: `"` (if there's an option to quote all text cells, enable it).
+- The 'Windows line endings' setting complies with all of the above.
+- If file import fails with "File copy failed: source file does not exist," try setting the file extension to .txt.
+
+
+## IMPORTANT
+
+- Note that Date fields are not yet supported.
+- Note that passwords can only be imported as plain text, and will be converted to MD5 by Backdrop.
